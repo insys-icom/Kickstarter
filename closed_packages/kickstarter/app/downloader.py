@@ -117,6 +117,7 @@ class Downloader(Thread):
 
         # download the file for arm64
         firmware_file_name = firmware_file_name.replace(".arm32.tar", ".arm64.tar")
+        dl_path = dl_path.replace(".arm32.tar", ".arm64.tar")
 
         return self.__download_file(dl_path, firmware_path, firmware_file_name, protocol, hostname)
 
