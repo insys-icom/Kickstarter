@@ -790,9 +790,7 @@ function add_upload(entry, i, paint_add) {
     sel.id = "file_to_write_" + rand_id;
     sel.name = sel.id;
     row.insertCell().appendChild(sel);
-    if (selected_firmware) {
-        change_file_to_write(sel.id, entry["filename"]);
-    }
+    change_file_to_write(sel.id, entry["filename"]);
 
     // second column: paint the checkbox for activating detected ASCII files
     let activate = document.createElement("input");
